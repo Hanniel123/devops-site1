@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f0">
+    <meta name="description" content="Une idée, une question ou une jolie adresse à partager ? Écrivez à l’équipe Plein Air.">
+    <title>Contact — Plein Air</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Plein Air, accueil">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>plein air<span class="brand-period">.</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="index.html">Découvrir</a>
+        <a class="nav-link" href="index.html#idees">Les idées du moment</a>
+        <a class="nav-cta active" href="contacte.html" aria-current="page">On se parle <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="contact-main page-width">
+      <section class="contact-intro">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> La boîte aux idées</p>
+        <h1>On aime bien<br>les <em>bonjour.</em></h1>
+        <p class="contact-lead">Une question, un coin secret à partager ou juste envie de papoter ? Notre boîte mail est grande ouverte.</p>
+        <div class="contact-doodle" aria-hidden="true">
+          <span class="doodle-sun">✳</span>
+          <span class="doodle-note">On vous lit<br>pour de vrai !</span>
+          <svg viewBox="0 0 240 120" role="presentation">
+            <path d="M8 92c44-65 90-64 123-28 25 27 47 16 58-3 10-17 19-17 38-18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+            <path d="m215 34 14 9-15 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="contact-detail">
+          <span class="detail-icon" aria-hidden="true">@</span>
+          <div><span class="detail-label">Pour les mots doux</span><a href="mailto:bonjour@pleinair.example">bonjour@pleinair.example</a></div>
+        </div>
+        <p class="response-note"><span aria-hidden="true">☀</span> En général, on répond sous deux jours ouvrés.</p>
+      </section>
+
+      <section class="contact-form-wrap" aria-labelledby="form-title">
+        <div class="form-heading">
+          <span class="form-stamp" aria-hidden="true">✉</span>
+          <div><p class="eyebrow">À votre tour</p><h2 id="form-title">Dites-nous tout.</h2></div>
+        </div>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Votre prénom</label>
+              <input id="name" name="name" type="text" autocomplete="given-name" placeholder="Camille" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Votre adresse mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="camille@exemple.fr" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">Le sujet du jour</label>
+            <select id="subject" name="subject" required>
+              <option value="" selected disabled>Choisissez une option</option>
+              <option value="question">J’ai une question</option>
+              <option value="idea">J’ai une idée d’escapade</option>
+              <option value="hello">Je voulais juste dire bonjour</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Votre petit mot</label>
+            <textarea id="message" name="message" rows="5" placeholder="Il y a un endroit que vous adorez ? On veut tout savoir…" required></textarea>
+          </div>
+          <button class="button button-dark form-submit" type="submit">Envoyer le message <span aria-hidden="true">↗</span></button>
+          <p class="form-disclaimer">Formulaire de démonstration : aucun message ne sera transmis.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>plein air<span class="brand-period">.</span></span></a>
+      <p>Fait avec curiosité, quelque part en France.</p>
+      <a class="footer-link" href="index.html">Retour à l’accueil <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script>
+      document.getElementById("contact-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        document.getElementById("form-status").textContent =
+          "Merci pour votre mot ! Ceci est une démo : votre message n’a pas été envoyé.";
+      });
+    </script>
+  </body>
+</html>
